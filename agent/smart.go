@@ -139,7 +139,7 @@ func (sm *SmartManager) RefreshDevice(forceScan bool, deviceName string) (bool, 
 			}
 			complete = false
 			if !errors.Is(err, errStandby) {
-				slog.Info("smartctl failed", "device", target.name, "err", err)
+				slog.Debug("smartctl failed", "device", target.name, "err", err)
 				collectErr = err
 			}
 			continue
